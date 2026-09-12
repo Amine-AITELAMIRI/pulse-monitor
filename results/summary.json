@@ -1,0 +1,347 @@
+{
+  "subjects": 15,
+  "all": {
+    "windows": 16181,
+    "baseline": {
+      "kept": 16179,
+      "coverage": 0.9999,
+      "mae_bpm": 9.37
+    },
+    "quality_gate": {
+      "kept": 7711,
+      "coverage": 0.4765,
+      "mae_bpm": 3.29
+    },
+    "low_motion_comparison": {
+      "kept": 7711,
+      "coverage": 0.4765,
+      "mae_bpm": 5.23
+    }
+  },
+  "sitting_baseline": {
+    "windows": 1128,
+    "baseline": {
+      "kept": 1128,
+      "coverage": 1.0,
+      "mae_bpm": 4.13
+    },
+    "quality_gate": {
+      "kept": 981,
+      "coverage": 0.8697,
+      "mae_bpm": 1.57
+    },
+    "low_motion_comparison": {
+      "kept": 1007,
+      "coverage": 0.8927,
+      "mae_bpm": 3.3
+    }
+  },
+  "walking": {
+    "windows": 1164,
+    "baseline": {
+      "kept": 1164,
+      "coverage": 1.0,
+      "mae_bpm": 15.32
+    },
+    "quality_gate": {
+      "kept": 221,
+      "coverage": 0.1899,
+      "mae_bpm": 5.32
+    },
+    "low_motion_comparison": {
+      "kept": 338,
+      "coverage": 0.2904,
+      "mae_bpm": 10.76
+    }
+  },
+  "by_subject": {
+    "S1": {
+      "windows": 1151,
+      "baseline": {
+        "kept": 1151,
+        "coverage": 1.0,
+        "mae_bpm": 11.06
+      },
+      "quality_gate": {
+        "kept": 625,
+        "coverage": 0.543,
+        "mae_bpm": 4.32
+      },
+      "low_motion_comparison": {
+        "kept": 625,
+        "coverage": 0.543,
+        "mae_bpm": 6.04
+      }
+    },
+    "S10": {
+      "windows": 1331,
+      "baseline": {
+        "kept": 1331,
+        "coverage": 1.0,
+        "mae_bpm": 8.12
+      },
+      "quality_gate": {
+        "kept": 695,
+        "coverage": 0.5222,
+        "mae_bpm": 2.41
+      },
+      "low_motion_comparison": {
+        "kept": 695,
+        "coverage": 0.5222,
+        "mae_bpm": 3.92
+      }
+    },
+    "S11": {
+      "windows": 1131,
+      "baseline": {
+        "kept": 1131,
+        "coverage": 1.0,
+        "mae_bpm": 7.96
+      },
+      "quality_gate": {
+        "kept": 574,
+        "coverage": 0.5075,
+        "mae_bpm": 3.28
+      },
+      "low_motion_comparison": {
+        "kept": 574,
+        "coverage": 0.5075,
+        "mae_bpm": 4.71
+      }
+    },
+    "S12": {
+      "windows": 989,
+      "baseline": {
+        "kept": 989,
+        "coverage": 1.0,
+        "mae_bpm": 10.03
+      },
+      "quality_gate": {
+        "kept": 478,
+        "coverage": 0.4833,
+        "mae_bpm": 3.64
+      },
+      "low_motion_comparison": {
+        "kept": 478,
+        "coverage": 0.4833,
+        "mae_bpm": 6.37
+      }
+    },
+    "S13": {
+      "windows": 1142,
+      "baseline": {
+        "kept": 1142,
+        "coverage": 1.0,
+        "mae_bpm": 5.0
+      },
+      "quality_gate": {
+        "kept": 733,
+        "coverage": 0.6419,
+        "mae_bpm": 2.62
+      },
+      "low_motion_comparison": {
+        "kept": 733,
+        "coverage": 0.6419,
+        "mae_bpm": 4.12
+      }
+    },
+    "S14": {
+      "windows": 1119,
+      "baseline": {
+        "kept": 1119,
+        "coverage": 1.0,
+        "mae_bpm": 7.05
+      },
+      "quality_gate": {
+        "kept": 656,
+        "coverage": 0.5862,
+        "mae_bpm": 2.91
+      },
+      "low_motion_comparison": {
+        "kept": 656,
+        "coverage": 0.5862,
+        "mae_bpm": 7.29
+      }
+    },
+    "S15": {
+      "windows": 992,
+      "baseline": {
+        "kept": 992,
+        "coverage": 1.0,
+        "mae_bpm": 8.0
+      },
+      "quality_gate": {
+        "kept": 514,
+        "coverage": 0.5181,
+        "mae_bpm": 3.42
+      },
+      "low_motion_comparison": {
+        "kept": 514,
+        "coverage": 0.5181,
+        "mae_bpm": 4.21
+      }
+    },
+    "S2": {
+      "windows": 1025,
+      "baseline": {
+        "kept": 1025,
+        "coverage": 1.0,
+        "mae_bpm": 14.73
+      },
+      "quality_gate": {
+        "kept": 374,
+        "coverage": 0.3649,
+        "mae_bpm": 2.63
+      },
+      "low_motion_comparison": {
+        "kept": 374,
+        "coverage": 0.3649,
+        "mae_bpm": 6.14
+      }
+    },
+    "S3": {
+      "windows": 1092,
+      "baseline": {
+        "kept": 1092,
+        "coverage": 1.0,
+        "mae_bpm": 4.99
+      },
+      "quality_gate": {
+        "kept": 614,
+        "coverage": 0.5623,
+        "mae_bpm": 2.74
+      },
+      "low_motion_comparison": {
+        "kept": 614,
+        "coverage": 0.5623,
+        "mae_bpm": 3.54
+      }
+    },
+    "S4": {
+      "windows": 1143,
+      "baseline": {
+        "kept": 1143,
+        "coverage": 1.0,
+        "mae_bpm": 10.77
+      },
+      "quality_gate": {
+        "kept": 397,
+        "coverage": 0.3473,
+        "mae_bpm": 4.6
+      },
+      "low_motion_comparison": {
+        "kept": 397,
+        "coverage": 0.3473,
+        "mae_bpm": 4.42
+      }
+    },
+    "S5": {
+      "windows": 1163,
+      "baseline": {
+        "kept": 1163,
+        "coverage": 1.0,
+        "mae_bpm": 10.83
+      },
+      "quality_gate": {
+        "kept": 355,
+        "coverage": 0.3052,
+        "mae_bpm": 3.5
+      },
+      "low_motion_comparison": {
+        "kept": 355,
+        "coverage": 0.3052,
+        "mae_bpm": 4.08
+      }
+    },
+    "S6": {
+      "windows": 656,
+      "baseline": {
+        "kept": 656,
+        "coverage": 1.0,
+        "mae_bpm": 6.16
+      },
+      "quality_gate": {
+        "kept": 330,
+        "coverage": 0.503,
+        "mae_bpm": 2.91
+      },
+      "low_motion_comparison": {
+        "kept": 330,
+        "coverage": 0.503,
+        "mae_bpm": 3.91
+      }
+    },
+    "S7": {
+      "windows": 1167,
+      "baseline": {
+        "kept": 1167,
+        "coverage": 1.0,
+        "mae_bpm": 4.71
+      },
+      "quality_gate": {
+        "kept": 828,
+        "coverage": 0.7095,
+        "mae_bpm": 2.71
+      },
+      "low_motion_comparison": {
+        "kept": 828,
+        "coverage": 0.7095,
+        "mae_bpm": 4.37
+      }
+    },
+    "S8": {
+      "windows": 1010,
+      "baseline": {
+        "kept": 1008,
+        "coverage": 0.998,
+        "mae_bpm": 15.44
+      },
+      "quality_gate": {
+        "kept": 341,
+        "coverage": 0.3376,
+        "mae_bpm": 4.97
+      },
+      "low_motion_comparison": {
+        "kept": 341,
+        "coverage": 0.3376,
+        "mae_bpm": 7.32
+      }
+    },
+    "S9": {
+      "windows": 1070,
+      "baseline": {
+        "kept": 1070,
+        "coverage": 1.0,
+        "mae_bpm": 15.99
+      },
+      "quality_gate": {
+        "kept": 197,
+        "coverage": 0.1841,
+        "mae_bpm": 5.62
+      },
+      "low_motion_comparison": {
+        "kept": 197,
+        "coverage": 0.1841,
+        "mae_bpm": 15.46
+      }
+    }
+  },
+  "examples": {
+    "sitting_retained": [
+      {
+        "seconds": 96,
+        "reference": 47.58490016808838,
+        "estimate": 49.87012987012987,
+        "accept": true
+      }
+    ],
+    "walking_inaccurate_withheld": [
+      {
+        "seconds": 6976,
+        "reference": 79.21645102802535,
+        "estimate": 106.66666666666667,
+        "accept": false
+      }
+    ]
+  }
+}
